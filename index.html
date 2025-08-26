@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Understanding "Compromisso"</title>
+    <!-- Use Google Fonts 'Inter' -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #ffffff; /* White text for contrast */
+        }
+        .amazon-bg {
+            /* Gradient background inspired by Amazon's dark tones */
+            background: linear-gradient(135deg, #131A22 0%, #000000 100%);
+            min-height: 100vh;
+        }
+        /* Keyframe animation for subtle background movement */
+        @keyframes subtle-move {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .animated-bg {
+            background-size: 400% 400%;
+            animation: subtle-move 20s ease infinite;
+        }
+        .golden-yellow {
+            color: #FF9900; /* Amazon's signature yellow/gold */
+        }
+        .rounded-card {
+            background-color: rgba(30, 41, 59, 0.7); /* A semi-transparent dark blue/gray */
+            backdrop-filter: blur(10px); /* Frosted glass effect */
+        }
+        .section-separator {
+            border-color: #3f4e66;
+        }
+        .shadow-glow {
+            box-shadow: 0 0 10px rgba(255, 153, 0, 0.3);
+        }
+        .drag-item {
+            cursor: grab;
+            user-select: none;
+            transition: transform 0.2s ease-in-out;
+        }
+        .drag-item.dragging {
+            opacity: 0.5;
+            transform: scale(1.05);
+        }
+        .drop-zone {
+            border: 2px dashed #4a5568;
+            transition: background-color 0.2s ease-in-out;
+        }
+        .drop-zone.dragover {
+            background-color: rgba(255, 153, 0, 0.2);
+            border-color: #FF9900;
+        }
+        .correct {
+            color: #38a169; /* Tailwind green-600 */
+        }
+        .incorrect {
+            color: #e53e3e; /* Tailwind red-600 */
+        }
+    </style>
+</head>
+<body class="amazon-bg animated-bg">
+
+    <div class="container mx-auto px-4 py-12 lg:py-24 max-w-4xl">
+
+        <!-- Header Section -->
+        <header class="text-center mb-12">
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold golden-yellow">
+                Unraveling 'Compromisso' 🕵️
+            </h1>
+            <p class="mt-4 text-xl sm:text-2xl font-light text-gray-300">
+                Learn the different ways to use "commitment" in English.
+            </p>
+        </header>
+        
+        <!-- Explanation Section - Moved to top -->
+        <section class="rounded-xl p-6 sm:p-8 md:p-10 shadow-glow mb-12">
+            <h2 class="text-2xl sm:text-3xl font-semibold mb-6">
+                So, What Does "Compromisso" Mean? 🧠
+            </h2>
+            <div class="space-y-6 text-lg">
+                <div>
+                    <h3 class="font-bold golden-yellow text-xl mb-2">
+                        1. A General Commitment or Obligation
+                    </h3>
+                    <p>
+                        This is the most common use. It refers to a general promise or obligation you have to someone or something.
+                    </p>
+                    <p class="font-light text-gray-300 italic">
+                        Example: "I have a family <span class="font-bold">commitment</span> this weekend." (Tenho um compromisso de família este fim de semana.)
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="font-bold golden-yellow text-xl mb-2">
+                        2. An Appointment or Meeting 📅
+                    </h3>
+                    <p>
+                        This is a specific time and place you need to be. It's often for business or a service.
+                    </p>
+                    <p class="font-light text-gray-300 italic">
+                        Example: "I have a dentist <span class="font-bold">appointment</span> at 3 p.m." (Eu tenho um compromisso com o dentista às 15h.)
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="font-bold golden-yellow text-xl mb-2">
+                        3. A Social Engagement or Gathering 🎉
+                    </h3>
+                    <p>
+                        This refers to a planned social event, like a party or a small get-together.
+                    </p>
+                    <p class="font-light text-gray-300 italic">
+                        Example: "I can't make it to your birthday, I have a <span class="font-bold">social engagement</span>." (Não posso ir ao seu aniversário, tenho um compromisso social.)
+                    </p>
+                    <ul class="list-disc list-inside space-y-2 mt-2">
+                        <li>
+                            <p class="text-white font-bold">More Examples:</p>
+                            <ul class="list-none space-y-1 mt-1">
+                                <li>
+                                    <p>English: a dinner with friends</p>
+                                    <p class="text-gray-400 italic">Portuguese: um jantar com amigos</p>
+                                </li>
+                                <li>
+                                    <p>English: a birthday party</p>
+                                    <p class="text-gray-400 italic">Portuguese: uma festa de aniversário</p>
+                                </li>
+                                <li>
+                                    <p>English: a wedding ceremony</p>
+                                    <p class="text-gray-400 italic">Portuguese: uma cerimônia de casamento</p>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <hr class="section-separator my-12" />
+
+        <!-- New Section: Common Expressions -->
+        <section class="rounded-xl p-6 sm:p-8 md:p-10 shadow-glow mb-12">
+            <h2 class="text-2xl sm:text-3xl font-semibold mb-6">
+                More Expressions for 'Compromisso' 🤔
+            </h2>
+            <div class="space-y-6 text-lg">
+                <div>
+                    <p class="font-bold golden-yellow text-xl mb-2">
+                        1. <span class="text-white">"I have something on."</span>
+                    </p>
+                    <p class="text-gray-300 italic mb-2">
+                        - Em português: "Tenho algo agendado."
+                    </p>
+                    <p>
+                        This is a very common and casual way to say you have a prior engagement without giving details.
+                    </p>
+                </div>
+                
+                <hr class="section-separator my-8" />
+
+                <div>
+                    <p class="font-bold golden-yellow text-xl mb-2">
+                        2. <span class="text-white">"I have plans."</span>
+                    </p>
+                    <p class="text-gray-300 italic mb-2">
+                        - Em português: "Eu tenho planos."
+                    </p>
+                    <p>
+                        A simple, direct phrase used for any pre-arranged activity, from a lunch meeting to a movie night.
+                    </p>
+                </div>
+
+                <hr class="section-separator my-8" />
+
+                <div>
+                    <p class="font-bold golden-yellow text-xl mb-2">
+                        3. <span class="text-white">"I'm tied up."</span>
+                    </p>
+                    <p class="text-gray-300 italic mb-2">
+                        - Em português: "Estou ocupado/a." ou "Estou enrolado/a."
+                    </p>
+                    <p>
+                        This implies you're busy and unavailable, often for a work or serious personal reason. It's a bit more formal.
+                    </p>
+                </div>
+
+                <hr class="section-separator my-8" />
+
+                <div>
+                    <p class="font-bold golden-yellow text-xl mb-2">
+                        4. <span class="text-white">"I'm booked."</span>
+                    </p>
+                    <p class="text-gray-300 italic mb-2">
+                        - Em português: "Minha agenda está cheia."
+                    </p>
+                    <p>
+                        This means your schedule is full. It's concise and works for both professional and social events.
+                    </p>
+                </div>
+
+                <hr class="section-separator my-8" />
+
+                <div>
+                    <p class="font-bold golden-yellow text-xl mb-2">
+                        5. <span class="text-white">"I have an engagement."</span>
+                    </p>
+                    <p class="text-gray-300 italic mb-2">
+                        - Em português: "Tenho um compromisso social."
+                    </p>
+                    <p>
+                        An "engagement" is a slightly more formal way to refer to a pre-arranged social or business event. It implies you have a specific time and place you need to be. It's not as common for casual plans, but perfect for more important events.
+                    </p>
+                    <p class="text-sm text-gray-400 mt-4">
+                        <span class="golden-yellow font-semibold">Examples of an "Engagement":</span>
+                        <br>
+                        - A wedding ceremony
+                        <br>
+                        - A dinner party
+                        <br>
+                        - A formal business luncheon
+                    </p>
+                    <p class="text-sm text-gray-400 mt-2">
+                        <span class="golden-yellow font-semibold">Real-life Example:</span>
+                        <br>
+                        "I'm sorry, I can't attend the work dinner. I have a family <span class="font-bold">engagement</span> that evening."
+                    </p>
+                </div>
+
+                <hr class="section-separator my-8" />
+
+                <div>
+                    <p class="font-bold golden-yellow text-xl mb-2">
+                        6. <span class="text-white">"I have a prior engagement."</span>
+                    </p>
+                    <p class="text-gray-300 italic mb-2">
+                        - Em português: "Tenho um compromisso prévio."
+                    </p>
+                    <p>
+                        This is a formal way to say you already have plans, often used in business or polite social contexts.
+                    </p>
+                </div>
+
+                <hr class="section-separator my-8" />
+
+                <div>
+                    <p class="font-bold golden-yellow text-xl mb-2">
+                        7. <span class="text-white">"I can't make it."</span>
+                    </p>
+                    <p class="text-gray-300 italic mb-2">
+                        - Em português: "Eu não consigo ir."
+                    </p>
+                    <p>
+                        This is a simple, direct, and versatile phrase for declining an invitation without giving a reason.
+                    </p>
+                    <p class="text-sm text-gray-400 mt-4">
+                        <span class="golden-yellow font-semibold">Common Mistake:</span> While "I can't go" is grammatically correct, it can sound a bit more abrupt. "I can't make it" is the most natural and polite way to decline an invitation in English, whether it's for a party or a meeting.
+                    </p>
+                    <p class="text-sm text-gray-400 mt-2">
+                        <span class="golden-yellow font-semibold">Real-life Example:</span>
+                        <br>
+                        "Hey, are you going to the company picnic on Saturday?"
+                        <br>
+                        "Unfortunately, <span class="font-bold">I can't make it</span>. I'm traveling with my family that weekend."
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-separator my-12" />
+
+        <!-- Special Tip Section -->
+        <section class="rounded-xl p-6 sm:p-8 md:p-10 shadow-glow mb-12">
+            <h2 class="text-2xl sm:text-3xl font-semibold mb-6">
+                Special Tip for Brazilians! 💡
+            </h2>
+            <div class="space-y-6 text-lg">
+                <p>
+                    Be careful with the word "<span class="font-bold">compromised</span>"!
+                </p>
+                <p>
+                    In English, "compromised" means that something is no longer secure or has been weakened. For example, a computer security system can be "compromised," or a reputation can be "compromised."
+                </p>
+                <p>
+                    It has a <span class="font-bold golden-yellow">very negative meaning</span>!
+                </p>
+                <p>
+                    So, if you want to say you have a doctor's appointment, you would say: "I have a doctor's <span class="font-bold">appointment</span>." You would NOT say: "I am <span class="font-bold">compromised</span> with the doctor." That would sound very strange and wrong to a native speaker.
+                </p>
+                <p class="mt-8 text-xl font-bold golden-yellow">
+                    Dica Especial para Brasileiros! 💡
+                </p>
+                <p>
+                    Cuidado com a palavra "<span class="font-bold">compromised</span>"!
+                </p>
+                <p>
+                    Em inglês, "compromised" significa que algo não é mais seguro ou foi enfraquecido. Por exemplo, um sistema de segurança de computador pode ser "compromised," ou uma reputação pode ser "compromised."
+                </p>
+                <p>
+                    Tem um <span class="font-bold golden-yellow">significado muito negativo</span>!
+                </p>
+                <p>
+                    Então, se você quiser dizer que tem uma consulta com o médico, você diria: "I have a doctor's <span class="font-bold">appointment</span>." Você NÃO diria: "I am <span class="font-bold">compromised</span> with the doctor." Isso soaria muito estranho e errado para um falante nativo.
+                </p>
+            </div>
+        </section>
+        
+        <hr class="section-separator my-12" />
+
+        <!-- English Story Section -->
+        <section class="rounded-xl p-6 sm:p-8 md:p-10 shadow-glow mb-12">
+            <h2 class="text-2xl sm:text-3xl font-semibold mb-6">
+                The Stories: Casual Conversations ☕
+            </h2>
+            <div class="space-y-4 text-lg">
+                <p>
+                    <span class="font-bold golden-yellow">Alex:</span> Hey Chris, are you up for a coffee later? I'm free this afternoon.
+                </p>
+                <p>
+                    <span class="font-bold golden-yellow">Chris:</span> Oh, I wish! I can't today. I have a prior <span class="font-bold">commitment (compromisso)</span> to help my sister move. It's a big <span class="font-bold">commitment (compromisso)</span>, she has a ton of stuff.
+                </p>
+                <p>
+                    <span class="font-bold golden-yellow">Alex:</span> Ah, that's a shame. How about tomorrow?
+                </p>
+                <p>
+                    <span class="font-bold golden-yellow">Chris:</span> Let me check my schedule... Hmm, I've got a tennis <span class="font-bold">appointment (compromisso)</span> at 10 a.m., but I'm free after lunch.
+                </p>
+                <p>
+                    <span class="font-bold golden-yellow">Alex:</span> Perfect! Or, wait. I might have a work <span class="font-bold">thing (coisa)</span> to do. Let me get back to you. I'm not sure if I'm free, I need to check my calendar.
+                </p>
+                <p>
+                    <span class="font-bold golden-yellow">Chris:</span> Sure, just text me. My weekend's getting booked up. I also have a <span class="font-bold">social engagement (compromisso social)</span> with some friends for dinner. It's not a big party, just a small gathering.
+                </p>
+                <p>
+                    <span class="font-bold golden-yellow">Alex:</span> Sounds good. Hopefully, we can find a time that works for both of us!
+                </p>
+                <p>
+                    <span class="font-bold golden-yellow">Chris:</span> Me too! Talk soon.
+                </p>
+                
+                <hr class="section-separator my-8" />
+                
+                <p>
+                    <span class="font-bold golden-yellow">Story 3: A Doctor's Visit</span>
+                </p>
+                <p>
+                    <span class="font-bold golden-yellow">Carlos:</span> Hi Maria, I need to reschedule our team sync for this afternoon. Are you free tomorrow morning?
+                </p>
+                <p>
+                    <span class="font-bold golden-yellow">Maria:</span> I am so sorry, but I can't. I have a doctor's <span class="font-bold">appointment (compromisso)</span> at 10 a.m., and I need to honor that <span class="font-bold">commitment (compromisso)</span>. How about we aim for tomorrow afternoon instead?
+                </p>
+                <p>
+                    <span class="font-bold golden-yellow">Carlos:</span> That works for me. Thanks for letting me know!
+                </p>
+            </div>
+        </section>
+
+        <hr class="section-separator my-12" />
+
+        <!-- Professional Story Section - New content -->
+        <section class="rounded-xl p-6 sm:p-8 md:p-10 shadow-glow mb-12">
+            <h2 class="text-2xl sm:text-3xl font-semibold mb-6">
+                The Stories: Professional Settings 💼
+            </h2>
+            <div class="space-y-4 text-lg">
+                <p>
+                    <span class="font-bold golden-yellow">Story 1: A Last-Minute Meeting</span>
+                </p>
+                <p>
+                    <span class="font-bold golden-yellow">Sarah:</span> Hi Mark, are you free for a quick meeting to discuss the Q3 report?
+                </p>
+                <p>
+                    <span class="font-bold golden-yellow">Mark:</span> I can't at the moment. I have a prior <span class="font-bold">commitment (compromisso)</span> with a client call. I'm on a tight deadline for the new pitch. Can we schedule a new <span class="font-bold">appointment (compromisso)</span> for tomorrow?
+                </p>
+                <p>
+                    <span class="font-bold golden-yellow">Sarah:</span> Absolutely. Let's find a time that works for both of us. My schedule is pretty full this week.
+                </p>
+
+                <hr class="section-separator my-8" />
+
+                <p>
+                    <span class="font-bold golden-yellow">Story 2: Rescheduling a Task</span>
+                </p>
+                <p>
+                    <span class="font-bold golden-yellow">Michael:</span> Beth, I need that market analysis report by 5 p.m. today. Can you have it ready?
+                </p>
+                <p>
+                    <span class="font-bold golden-yellow">Beth:</span> I apologize, Michael, but I have a professional <span class="font-bold">commitment (compromisso)</span> that I can't break. An unexpected issue came up with the client account, and I have an <span class="font-bold">engagement (compromisso)</span> with them at 3 p.m. to resolve it. I can work on the report immediately after.
+                </p>
+                <p>
+                    <span class="font-bold golden-yellow">Michael:</span> I understand. Client issues take priority. Just get it to me as soon as you can.
+                </p>
+            </div>
+        </section>
+        
+        <hr class="section-separator my-12" />
+
+        <!-- Fill-in-the-Blanks Section -->
+        <section class="rounded-xl p-6 sm:p-8 md:p-10 shadow-glow mb-12">
+            <h2 class="text-2xl sm:text-3xl font-semibold mb-6">
+                Practice Time: Fill in the Blanks 📝
+            </h2>
+            <div class="space-y-8 text-lg" id="fill-in-blanks-container">
+                <!-- Blanks will be populated by JavaScript -->
+            </div>
+            <div class="mt-8 text-center">
+                <button id="check-blanks-btn" class="px-6 py-3 rounded-full font-bold text-white bg-golden-yellow hover:bg-yellow-600 transition-colors">
+                    Check Answers
+                </button>
+            </div>
+        </section>
+
+        <hr class="section-separator my-12" />
+        
+        <!-- Drag and Drop Section -->
+        <section class="rounded-xl p-6 sm:p-8 md:p-10 shadow-glow mb-12">
+            <h2 class="text-2xl sm:text-3xl font-semibold mb-6">
+                Practice Time: Drag and Drop 🎯
+            </h2>
+            <p class="text-gray-300 mb-6">
+                Drag the phrases to their correct definitions or sentences below.
+            </p>
+            
+            <!-- Container for draggable items -->
+            <div id="drag-items-container" class="flex flex-wrap justify-center mb-8 p-4 bg-gray-700 rounded-lg">
+                <!-- Drag items will be populated by JavaScript -->
+            </div>
+            
+            <!-- Container for drop zones -->
+            <div class="space-y-6" id="drop-zones-container">
+                <!-- Drop zones will be populated by JavaScript -->
+            </div>
+
+            <div class="mt-8 text-center">
+                <button id="check-drag-btn" class="px-6 py-3 rounded-full font-bold text-white bg-golden-yellow hover:bg-yellow-600 transition-colors">
+                    Check Answers
+                </button>
+            </div>
+        </section>
+        
+        <hr class="section-separator my-12" />
+
+        <!-- Footer -->
+        <footer class="text-center text-gray-500 text-sm mt-12">
+            <p>&copy; 2025 Created by Teacher Daby</p>
+        </footer>
+
+    </div>
+
+    <!-- JavaScript for exercises -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Fill-in-the-blanks data
+            const blanksData = [
+                {
+                    sentence: "I have a doctor's __ to get my yearly checkup.",
+                    correctAnswer: "appointment",
+                    options: ["appointment", "commitment", "engagement"]
+                },
+                {
+                    sentence: "Working on this project is a long-term __ for me.",
+                    correctAnswer: "commitment",
+                    options: ["commitment", "appointment", "engagement"]
+                },
+                {
+                    sentence: "We can't attend the wedding; we have a prior __.",
+                    correctAnswer: "engagement",
+                    options: ["engagement", "commitment", "appointment"]
+                },
+                {
+                    sentence: "She made a __ to the team that she would finish the work on time.",
+                    correctAnswer: "commitment",
+                    options: ["commitment", "appointment", "engagement"]
+                },
+                {
+                    sentence: "My boss has a meeting __ with a new client at 2 p.m.",
+                    correctAnswer: "appointment",
+                    options: ["appointment", "commitment", "engagement"]
+                },
+                {
+                    sentence: "I have a dinner __ with friends tonight.",
+                    correctAnswer: "engagement",
+                    options: ["engagement", "commitment", "appointment"]
+                },
+                {
+                    sentence: "His __ to fitness is truly impressive.",
+                    correctAnswer: "commitment",
+                    options: ["commitment", "appointment", "engagement"]
+                },
+                {
+                    sentence: "Can we schedule an __ for next Tuesday?",
+                    correctAnswer: "appointment",
+                    options: ["appointment", "commitment", "engagement"]
+                },
+                {
+                    sentence: "The prime minister has a series of important __s to attend this week.",
+                    correctAnswer: "engagement",
+                    options: ["engagement", "commitment", "appointment"]
+                },
+                {
+                    sentence: "The company's __ to customer service is their top priority.",
+                    correctAnswer: "commitment",
+                    options: ["commitment", "appointment", "engagement"]
+                }
+            ];
+
+            const blanksContainer = document.getElementById('fill-in-blanks-container');
+            const checkBlanksBtn = document.getElementById('check-blanks-btn');
+
+            // Function to shuffle an array
+            function shuffle(array) {
+                for (let i = array.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [array[i], array[j]] = [array[j], array[i]];
+                }
+                return array;
+            }
+
+            // Populate fill-in-the-blanks
+            blanksData.forEach((item, index) => {
+                const sentenceDiv = document.createElement('div');
+                sentenceDiv.className = "flex flex-col sm:flex-row items-start sm:items-center space-y-2 sm:space-y-0 sm:space-x-2";
+                
+                const sentenceText = item.sentence.replace('__', `<span id="blank-${index}"></span>`);
+                sentenceDiv.innerHTML = `<p>${sentenceText}</p>`;
+                
+                const selectEl = document.createElement('select');
+                selectEl.id = `select-${index}`;
+                selectEl.className = "px-3 py-1 rounded bg-gray-800 text-white border border-gray-600";
+                
+                // Add a default option
+                const defaultOption = document.createElement('option');
+                defaultOption.value = "";
+                defaultOption.text = "---";
+                selectEl.appendChild(defaultOption);
+                
+                // Shuffle options before adding them
+                const shuffledOptions = shuffle([...item.options]);
+                shuffledOptions.forEach(option => {
+                    const optionEl = document.createElement('option');
+                    optionEl.value = option;
+                    optionEl.text = option;
+                    selectEl.appendChild(optionEl);
+                });
+
+                sentenceDiv.querySelector(`#blank-${index}`).appendChild(selectEl);
+                blanksContainer.appendChild(sentenceDiv);
+            });
+
+            // Check fill-in-the-blanks answers
+            checkBlanksBtn.addEventListener('click', () => {
+                blanksData.forEach((item, index) => {
+                    const selectEl = document.getElementById(`select-${index}`);
+                    const spanEl = document.getElementById(`blank-${index}`);
+                    
+                    if (selectEl.value === item.correctAnswer) {
+                        spanEl.classList.remove('incorrect');
+                        spanEl.classList.add('correct');
+                    } else {
+                        spanEl.classList.remove('correct');
+                        spanEl.classList.add('incorrect');
+                    }
+                });
+            });
+
+            // New Drag and Drop data and logic
+            const dragDropData = [
+                {
+                    text: "I have a big family.",
+                    answer: "commitment",
+                    phrase: "commitment"
+                },
+                {
+                    text: "I have a specific time to meet the dentist.",
+                    answer: "appointment",
+                    phrase: "appointment"
+                },
+                {
+                    text: "A planned social event like a dinner party or wedding.",
+                    answer: "engagement",
+                    phrase: "engagement"
+                },
+                {
+                    text: "I already have things scheduled for that time.",
+                    answer: "plans",
+                    phrase: "plans"
+                },
+                {
+                    text: "I'm not available because I'm busy with something else.",
+                    answer: "tied up",
+                    phrase: "tied up"
+                },
+                {
+                    text: "My entire schedule is full and I have no free time.",
+                    answer: "booked",
+                    phrase: "booked"
+                },
+                {
+                    text: "I can't attend because I already have an event scheduled.",
+                    answer: "prior engagement",
+                    phrase: "prior engagement"
+                },
+                {
+                    text: "I have something scheduled without being specific.",
+                    answer: "something on",
+                    phrase: "something on"
+                },
+                {
+                    text: "I'm unable to attend or arrive.",
+                    answer: "can't make it",
+                    phrase: "can't make it"
+                },
+                {
+                    text: "A timeline or sequence of events.",
+                    answer: "schedule",
+                    phrase: "schedule"
+                }
+            ];
+
+            const dragItemsContainer = document.getElementById('drag-items-container');
+            const dropZonesContainer = document.getElementById('drop-zones-container');
+            const checkDragBtn = document.getElementById('check-drag-btn');
+            
+            // Populate drag items
+            const shuffledDragItems = shuffle(dragDropData.map(item => item.phrase));
+            shuffledDragItems.forEach((phrase, index) => {
+                const dragItemEl = document.createElement('div');
+                dragItemEl.className = "drag-item px-4 py-2 m-2 bg-yellow-600 rounded-lg text-white font-semibold cursor-grab";
+                dragItemEl.setAttribute('draggable', 'true');
+                dragItemEl.id = `drag-${phrase.replace(/\s+/g, '-')}`;
+                dragItemEl.innerText = phrase;
+                dragItemsContainer.appendChild(dragItemEl);
+            });
+
+            // Populate drop zones
+            dragDropData.forEach((item, index) => {
+                const dropZoneEl = document.createElement('div');
+                dropZoneEl.className = "drop-zone p-4 rounded-lg bg-gray-800 flex flex-col sm:flex-row items-center justify-between";
+                dropZoneEl.id = `drop-zone-${index}`;
+                dropZoneEl.setAttribute('data-answer', item.answer);
+                
+                const textParagraph = document.createElement('p');
+                textParagraph.className = "text-lg font-medium mr-4 mb-2 sm:mb-0";
+                textParagraph.innerText = item.text;
+
+                const droppedItemSpan = document.createElement('span');
+                droppedItemSpan.className = "w-full sm:w-1/2 h-12 border-2 border-dashed border-gray-500 rounded-lg flex items-center justify-center text-gray-400";
+                droppedItemSpan.id = `dropped-${index}`;
+                
+                dropZoneEl.appendChild(textParagraph);
+                dropZoneEl.appendChild(droppedItemSpan);
+                dropZonesContainer.appendChild(dropZoneEl);
+            });
+            
+            // Drag and Drop functionality
+            let draggedItem = null;
+
+            document.querySelectorAll('.drag-item').forEach(item => {
+                item.addEventListener('dragstart', (e) => {
+                    draggedItem = item;
+                    setTimeout(() => item.classList.add('dragging'), 0);
+                });
+                item.addEventListener('dragend', () => {
+                    draggedItem.classList.remove('dragging');
+                    draggedItem = null;
+                });
+            });
+
+            document.querySelectorAll('.drop-zone').forEach(zone => {
+                zone.addEventListener('dragover', (e) => {
+                    e.preventDefault();
+                    zone.classList.add('dragover');
+                });
+                zone.addEventListener('dragleave', () => {
+                    zone.classList.remove('dragover');
+                });
+                zone.addEventListener('drop', (e) => {
+                    e.preventDefault();
+                    zone.classList.remove('dragover');
+                    
+                    if (draggedItem) {
+                        const droppedInSpan = zone.querySelector('span');
+                        if (droppedInSpan.innerText === '') { // Only allow one item per zone
+                            droppedInSpan.innerText = draggedItem.innerText;
+                            droppedInSpan.className = 'font-bold text-white';
+                            draggedItem.style.display = 'none';
+                        }
+                    }
+                });
+            });
+
+            checkDragBtn.addEventListener('click', () => {
+                document.querySelectorAll('.drop-zone').forEach(zone => {
+                    const droppedSpan = zone.querySelector('span');
+                    const droppedItem = droppedSpan.innerText.trim().toLowerCase();
+                    const correctValue = zone.getAttribute('data-answer');
+                    
+                    const pEl = zone.querySelector('p');
+                    if (droppedItem === correctValue) {
+                        pEl.classList.remove('incorrect');
+                        pEl.classList.add('correct');
+                    } else {
+                        pEl.classList.remove('correct');
+                        pEl.classList.add('incorrect');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
